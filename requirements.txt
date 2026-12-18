@@ -1,0 +1,11 @@
+Flask
+mysql-connector-python
+python-dotenv
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+Pillow
+cryptography

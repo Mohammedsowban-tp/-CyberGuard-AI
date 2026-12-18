@@ -1,0 +1,63 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Uploaded user files
+/static/upload/*
+!/static/upload/.gitkeep
+
+
+# APK files
+*.apk
+
+# Installer files
+*.exe
+
+# Database local files
+*.db
+*.sqlite3
+
+# Original database dump - contains sample credentials and personal-looking data
+/database/android_malware.sql
+
+# Local archives
+*.zip
+
+# Datasets - source and redistribution permission unconfirmed
+/static/dataset/datafile.csv
+/Android_Permission.csv
+
+/static/key.txt
+
+/static/prehash.txt
